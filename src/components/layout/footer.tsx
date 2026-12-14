@@ -52,6 +52,11 @@ export function Footer() {
                   Jadi Mitra Pemilik
                 </Link>
               </li>
+              <li>
+                <Link href="/terms" className="hover:text-white transition-colors">
+                  Syarat &amp; Ketentuan
+                </Link>
+              </li>
             </ul>
           </div>
 
@@ -78,7 +83,13 @@ export function Footer() {
 
         <div className="mt-10 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-6 text-xs text-white/55 sm:flex-row">
           <p>&copy; {new Date().getFullYear()} RentMate Malang. Seluruh hak cipta dilindungi.</p>
-          <p>Dikelola dengan standar keamanan &amp; verifikasi admin.</p>
+          <div className="flex flex-wrap items-center gap-4">
+            <Link href="/terms" className="hover:text-white transition-colors">
+              Syarat &amp; Ketentuan
+            </Link>
+            <span aria-hidden="true" className="text-white/25">&bull;</span>
+            <p>Dikelola dengan standar keamanan &amp; verifikasi admin.</p>
+          </div>
         </div>
       </div>
     </footer>

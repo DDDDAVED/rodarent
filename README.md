@@ -49,4 +49,6 @@ Marketplace sewa motor untuk wilayah Malang Raya (Kota Malang & Batu), menghubun
 6. **Verifikasi Pembayaran**: Di `/admin/payments`, Admin menandai pembayaran `Paid` -> status booking otomatis `Confirmed`.
 7. **Serah Terima & Pengembalian**: Di `/owner/bookings`, Owner klik **Serahkan Motor** (`Confirmed` -> `Active`), lalu saat selesai klik **Motor Dikembalikan** (`Active` -> `Completed`). Pastikan baris `owner_earnings` terbuat (komisi 10%).
 8. **Pencairan Dana**: Di `/admin/payouts`, Admin mengubah earning `Pending` -> `Available`. Di `/owner/earnings`, Owner klik **Cairkan Dana** dan isi rekening -> Admin memproses payout (`Processed`).
-9. **Ulasan**: Di `/dashboard` tab **Riwayat Sewa**, Customer memberi ulasan bintang 1–5 dan komentar -> ulasan muncul di halaman `/motor/[id]` dan landing page.
+9. **Ulasan**: Di `/dashboard` tab **Riwayat Sewa**, Customer memberi ulasan bintang 1–5 dan komentar -> ulasan muncul di halaman `/motor/[id]` dan landing page. 
+
+tes push

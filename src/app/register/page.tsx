@@ -189,6 +189,14 @@ function RegisterForm() {
               ? "Daftar & Jadi Mitra"
               : "Daftar Sekarang"}
         </Button>
+
+        <p className="text-center text-xs leading-relaxed text-muted">
+          Dengan mendaftar, Anda menyetujui{" "}
+          <Link href="/terms" className="font-semibold text-royal hover:underline">
+            Syarat &amp; Ketentuan
+          </Link>{" "}
+          RentMate Malang.
+        </p>
       </form>
 
       <p className="mt-6 text-center text-sm text-muted">
